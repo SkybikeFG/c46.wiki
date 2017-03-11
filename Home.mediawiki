@@ -1,7 +1,10 @@
 ==Curtiss Wright C-46 Commando for FlightGear==
 The Curtiss Wright C-46 Commando is a WWII twin-engine, taildragger and cargo aircraft. It was designed in 1937 as a pressurized passenger airliner. In WWII there were 3,181 build - around half a dozen Commandos are still flying today.
 
-You have to install [http://www.flightgear.org FlightGear] to fly this monster (it has the span of a A320!).
+[[https://github.com/SkybikeFG/c46/blob/master/thumbnail.jpg]]
+
+You have to install [http://www.flightgear.org FlightGear] to fly this monster (it has the span of a A320!).</br>
+
 __TOC__
 ===Features===
 * New detailled 3D exterior model (just for FlightGear)
