@@ -11,7 +11,7 @@ __TOC__
 **Exterior animated
 ***Full landing gear animation
 ***Animated surfaces
-**Liverie system
+**Livery system
 ***US navy blue
 ***AEROCONDOR COLOMBIA
 
@@ -21,7 +21,7 @@ __TOC__
 ==Flying==
 ===Download===
 Download this file: Go to [https://github.com/SkybikeFG/c46/archive/master.zip]. 
-Download the file (Green button on the upper right "clone or download v" > "Download ZIP") and unzip it. Now you have to name the folder as "c46". (without this step it will not work later) Then put the folder to <code>FGdata/aircraft/</code>.
+Download the file (Green button on the upper right "clone or download v" > "Download ZIP") and unzip it. Now you have to name the folder "c46-master" as "c46". (without this step it will not work later) Then put the folder to <code>$FGdata/aircraft/</code>.
 
 My C-46 Commando needs the DC6 ([http://wiki.flightgear.org/Douglas_DC-6 Douglas DC6]) for its sounds. But this will be changed.
 
@@ -37,17 +37,23 @@ My C-46 Commando needs the DC6 ([http://wiki.flightgear.org/Douglas_DC-6 Douglas
 #On the runway you can give full power. Now use the rudder instead of brakes.
 #After takeoff press <code>g</code>
 
+[[http://abload.de/img/aero3kielstartupxqrn6.png]]
+
+
 ==Whats next?==
-*3D-cockpit (Work in progress)
-*Better sounds
+*3D-cockpit (Work in progress, see image)
+*New sounds
 *Startup system with autostart option
 *Fuel and payload system
 *Lights
 *more Liveries
-*Rembrandt
+*Dialogs
 *Rear cabin with seats
 
+==Cockpit version==
+There is temporary a development version with something like a 3D Cockpit. You will find it at the branch [https://github.com/SkybikeFG/c46/tree/SkybikeFG-cockpit -cockpit] ([https://github.com/SkybikeFG/c46/archive/SkybikeFG-cockpit.zip Download]). This is 'unstable', textures are missing, there are no shadows and no animations...
+[[http://abload.de/img/DevelopmentJan201826rg6.jpg]]
 ==Do you want to help?==
 *test the aircraft and write bug reports
 *create liveries of your favourite airline
-**contact me and i will send you a recent paintkit (ready for coming features)
+<!--**contact me and i will send you a recent paintkit (ready for coming features)-->
