@@ -52,7 +52,8 @@ My C-46 Commando needs the DC6 ([http://wiki.flightgear.org/Douglas_DC-6 Douglas
 
 ==Cockpit version==
 There is temporary a development version with something like a 3D Cockpit. You will find it at the branch [https://github.com/SkybikeFG/c46/tree/SkybikeFG-cockpit -cockpit] ([https://github.com/SkybikeFG/c46/archive/SkybikeFG-cockpit.zip Download]). This is 'unstable', textures are missing, there are no shadows and no animations...
-[[http://abload.de/img/DevelopmentJan201826rg6.jpg]]
+[[https://abload.de/img/developmentjan201826rems9f.png]]
+Image as of 03-2018. Cockpit not yet animated!
 ==Do you want to help?==
 *test the aircraft and write bug reports
 *create liveries of your favourite airline
