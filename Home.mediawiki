@@ -37,23 +37,27 @@ My C-46 Commando needs the DC6 ([http://wiki.flightgear.org/Douglas_DC-6 Douglas
 #On the runway you can give full power. Now use the rudder instead of brakes.
 #After takeoff press <code>g</code>
 
+TailWheel Lock will follow as soon as possible.
 [[http://abload.de/img/aero3kielstartupxqrn6.png]]
 
 
 ==Whats next?==
-*3D-cockpit (Work in progress, see image)
+*3D-cockpit:
+**animate pedestal
+**add instruments to panel(and animate them)
+**add overhead panels
 *New sounds
 *Startup system with autostart option
 *Fuel and payload system
 *Lights
 *more Liveries
 *Dialogs
-*Rear cabin with seats
+*Rear cabin with seats (some day...)
 
-==Cockpit version==
-There is temporary a development version with something like a 3D Cockpit. You will find it at the branch [https://github.com/SkybikeFG/c46/tree/SkybikeFG-cockpit -cockpit] ([https://github.com/SkybikeFG/c46/archive/SkybikeFG-cockpit.zip Download]). This is 'unstable', textures are missing, there are no shadows and no animations...
+==Cockpit==
+There is a basic 3D Cockpit. It is a slow but detailed progress. 
 [[https://abload.de/img/developmentjan201826rems9f.png]]
-Image as of 03-2018. Cockpit not yet animated!
+Image as of 03-2018.
 ==Do you want to help?==
 *test the aircraft and write bug reports
 *create liveries of your favourite airline
