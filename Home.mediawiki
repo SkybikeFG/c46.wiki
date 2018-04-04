@@ -27,8 +27,6 @@ __TOC__
 Download this file: Go to [https://github.com/SkybikeFG/c46/archive/master.zip]. 
 Download the file (Green button on the upper right "clone or download v" > "Download ZIP") and unzip it. Name the folder "c46-master" as "c46". (Without this step you would just see the infamous yellow glider) Then put the folder to <code>$FGdata/aircraft/</code>.
 
-My C-46 Commando needs the DC6 ([http://wiki.flightgear.org/Douglas_DC-6 Douglas DC6]) in the same folder for its sounds. But this will be changed.
-
 ===Startup===
 #Start FlightGear with the c46 at an airport.
 #Switch the magnetos to 3 (3 times <code> } </code> button)
@@ -53,7 +51,6 @@ My C-46 Commando needs the DC6 ([http://wiki.flightgear.org/Douglas_DC-6 Douglas
 **add overhead panels
 **more
 **lightmaps
-*New sounds
 *animate Cowl flaps (3d-Work)
 *new AO map (paintkit)
 *animate (Rudder/Elevator) Tab
@@ -66,6 +63,10 @@ My C-46 Commando needs the DC6 ([http://wiki.flightgear.org/Douglas_DC-6 Douglas
 *more Liveries
 *Dialogs (canvas?)
 *Rear cabin with seats (some day...)
+
+===Done===
+*Animated Pedestal
+*New sounds (still needs work)
 
 ==Cockpit== 
 [[https://abload.de/img/developmentjan201826rems9f.png]]
