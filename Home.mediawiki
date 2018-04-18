@@ -14,6 +14,7 @@ __TOC__
 **Livery system
 ***US navy blue
 ***AEROCONDOR COLOMBIA
+***Lufthansa
 
 *3D Cockpit
 **animated pedestal
@@ -52,7 +53,6 @@ Download the file (Green button on the upper right "clone or download v" > "Down
 **more
 **lightmaps
 *animate Cowl flaps (3d-Work)
-*new AO map (paintkit)
 *animate (Rudder/Elevator) Tab
 *Startup system with autostart option
 *understand Nasal
@@ -65,8 +65,10 @@ Download the file (Green button on the upper right "clone or download v" > "Down
 *Rear cabin with seats (some day...)
 
 ===Done===
+in 2018
 *Animated Pedestal
 *New sounds (still needs work)
+*new AO map (paintkit)
 
 ==Cockpit== 
 [[https://abload.de/img/developmentjan201826rems9f.png]]
@@ -75,4 +77,5 @@ Image as of 03-2018.
 *test the aircraft and write bug reports
 *take screenshots as splash screens
 *create liveries of your favourite airline
-<!--**contact me and i will send you a recent paintkit (ready for coming features)-->
+**contact me and i will send you a recent paintkit (ready for coming features)
+[[https://abload.de/img/lhstord8lswm.png]]
