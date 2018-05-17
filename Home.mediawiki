@@ -18,10 +18,13 @@ __TOC__
 
 *3D Cockpit
 **animated pedestal
+**some instruments
 
 *JSBsim FDM
 **costumized with 419 pages real handbook data ([http://www.avialogs.com/index.php/en/aircraft/usa/curtiss/c-46commando.html link])
 **Systems for (Oil-)cooling and Tailwheel lock, as well as real working supercharger, gear and flaps.
+
+[[/images/LHOcean.png]]
 
 ==Flying==
 ===Download===
@@ -43,12 +46,13 @@ Download the file (Green button on the upper right "clone or download v" > "Down
 #more than 5min full throttle may destroy your engine. Open your oilcooler (levers up). 
 #set supercharger to high (lever up) when reaching 10,000ft
 
-[[http://abload.de/img/aero3kielstartupxqrn6.png]]
+[[/images/AerocondorStartup.png]]
 
 
 ==Whats next?==
 *3D-cockpit:
-**add instruments to panel(and animate them)
+**add more instruments to panel(and animate them)
+**working autopilot
 **add overhead panels
 **more
 **lightmaps
@@ -69,13 +73,16 @@ in 2018
 *Animated Pedestal
 *New sounds (still needs work)
 *new AO map (paintkit)
+*some instruments (a lot to do)
 
 ==Cockpit== 
-[[https://abload.de/img/developmentjan201826rems9f.png]]
-Image as of 03-2018.
+This Cockpit has some modern instruments. I wanted to develop an airplane that could fly today (some do!). 
+WWII cockpits are designed for a whole crew (all Instruments only once), modern cockpits are designed for two pilots, no matter on which seat he/she is. So for a single user this modern one is easier to fly.
+[[/images/CockpitMay18.png]]
+Image as of 05-2018.
 ==Do you want to help?==
 *test the aircraft and write bug reports
 *take screenshots as splash screens
 *create liveries of your favourite airline
 **contact me and i will send you a recent paintkit (ready for coming features)
-[[https://abload.de/img/lhstord8lswm.png]]
+[[/images/LHStord.png]]
