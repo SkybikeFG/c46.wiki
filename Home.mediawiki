@@ -7,17 +7,18 @@ You have to install [http://www.flightgear.org FlightGear] to fly this monster (
 
 __TOC__
 ===Features===
-* New detailled 3D exterior model (just for FlightGear)
+* New detailled 3D exterior model
 **Exterior animated
 ***Full landing gear animation
 ***Animated surfaces
 **Livery system
-***US navy blue
-***AEROCONDOR COLOMBIA
+***Aerocondor Colombia
 ***Lufthansa
+***Tinker Belle
+***US navy blue
 
 *3D Cockpit
-**animated pedestal
+**animated center console
 **some instruments
 
 *JSBsim FDM
@@ -33,18 +34,21 @@ Download the file (Green button on the upper right "clone or download v" > "Down
 
 ===Startup===
 #Start FlightGear with the c46 at an airport.
-#Switch the magnetos to 3 (3 times <code> } </code> button)
-#Start the engine starter with <code>s</code>. This takes a few seconds. When you hear/see the running engine release the <code>s</code> button.
-
-===Taxi and Takeoff===
-#Set the flaps to two by pressing 2 times <code>]</code> 
-#Release parking Brake (<code>B</code> or lever)
-#Taxi on the runway. Lock the tailwheel to the rudder by pressing <code>l</code> (or using the lever) or use your brakes on <code>,</code> and <code>.</code> (float/point) buttons for steering.
-#On the runway you can give full power.
-#After takeoff press <code>g</code> (or red lever)
-
-#more than 5min full throttle may destroy your engine. Open your oilcooler (levers up). 
-#set supercharger to high (lever up) when reaching 10,000ft
+#Switch the magnetos to 3 (<code> } </code> button three times).
+#Start the engine starter with <code>s</code>. This takes a few seconds
+#When you hear/see the running engine release the <code>s</code> button.
+===Taxiing===
+#Set the flaps to two notches (<code>]</code> two times). 
+#Release parking Brake (<code>B</code> or lever on center console).
+#Lock the tailwheel to the rudder by pressing <code>l</code> (or using the lever on the center console), or use your brakes on <code>,</code> and <code>.</code> (float/point) buttons for steering.
+===Takeoff===
+#Full power to takeoff.
+#Rotate at correct takeoff speed for load.
+===Climbout===
+#Bring up gear by pressing <code>g</code>.
+#Open oil cooler doors by using levers on center console.
+#Retract the flaps as needed.
+#Set Supercharger to high (lever up) upon reaching 10,000 ft.
 
 [[/images/AerocondorStartup.png]]
 
@@ -69,11 +73,14 @@ Download the file (Green button on the upper right "clone or download v" > "Down
 *Rear cabin with seats (some day...)
 
 ===Done===
-in 2018
+Large Updates in 2018
 *Animated Pedestal
 *New sounds (still needs work)
-*new AO map (paintkit)
-*some instruments (a lot to do)
+*New AO maps (paintkits)
+*Some instruments (a lot to do)
+*New propeller
+*Help file
+
 
 ==Cockpit== 
 This Cockpit has some modern instruments. I wanted to develop an airplane that could fly today (some do!). 
@@ -84,5 +91,4 @@ Image as of 05-2018.
 *test the aircraft and write bug reports
 *take screenshots as splash screens
 *create liveries of your favourite airline
-**contact me and i will send you a recent paintkit (ready for coming features)
 [[/images/LHStord.png]]
