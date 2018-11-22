@@ -5,6 +5,7 @@ The Curtiss Wright C-46 Commando is a WWII twin-engine, taildragger and cargo ai
 
 __TOC__
 ===Features===
+'''''Note:''`' Some of these features might be visible on [https://github.com/SkybikeFG/c46/tree/Development development branch] only!'''
 * Detailled 3D exterior model
 **Exterior animated
 ***Full landing gear animation
@@ -17,7 +18,7 @@ __TOC__
 
 *3D Cockpit
 **animated center console
-**Most panel instruments
+**Panel ''(Updates on development branch)''
 
 *JSBsim FDM
 **costumized with 419 pages real handbook data ([http://www.avialogs.com/index.php/en/aircraft/usa/curtiss/c-46commando.html link])
@@ -47,6 +48,7 @@ Download the file (Green button on the upper right "clone or download v" > "Down
 #Bring up gear by pressing <code>g</code>.
 #Open oil cooler doors by using levers on center console.
 #Retract the flaps as needed.
+#Begin to lean mixture at 7,000 ft.
 #Set Supercharger to high (lever up) upon reaching 10,000 ft.
 
 [[/images/AerocondorStartup.png]]
@@ -84,11 +86,12 @@ Large Updates in 2018
 *New propeller
 *Help file
 *Fuel system
+*Panel model, texture, lightmap
 
 [[/images/TBlspv.png]]
 
 ==Cockpit== 
-The Cockpit ist based on the Tinker Belle has some modern instruments. I wanted to develop an airplane that could fly today (some do!). 
+The Cockpit ist based on the Tinker Belle has some modern instruments. I intended to develop an airplane that could fly today (some do!). 
 WWII cockpits are designed for a whole crew (all Instruments only once), modern cockpits are designed for two pilots, no matter on which seat he/she is. So for a single user this modern one is easier to fly. In addition it is hard to find pictures. 
 [[/images/Cockpit.png]]
 
