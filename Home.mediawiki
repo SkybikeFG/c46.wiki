@@ -12,16 +12,19 @@ __TOC__
 ***Animated surfaces
 **Livery system
 ***Aerocondor Colombia
+***Delta Air Freighter ''(development branch only)''
 ***Lufthansa
 ***Tinker Belle
 ***US navy blue
 
 *3D Cockpit
 **animated center console
-**Panel ''(Updates on development branch)''
+**Panel based on TinkerBelle, using lightmap and clickspots''(Updates on development branch)''
+**Animated seats
 
 *JSBsim FDM
-**costumized with 419 pages real handbook data ([http://www.avialogs.com/index.php/en/aircraft/usa/curtiss/c-46commando.html link])
+**costumized with 419 pages real handbook data ([http://www.avialogs.com/index.php/en/aircraft/usa/curtiss/c-46commando.html link]) 
+**Engines tuned in air and flight dynamics using [https://abload.de/img/pitchgearmomentmatlab93kou.png MATLAB] ''(development branch)''
 **Systems for (Oil-)cooling, Carburetor heater and Tailwheel lock, as well as superchargers, gear and flaps.
 **Fuel system with feeder tanks, fuel valves, crossfeed
 
@@ -40,7 +43,7 @@ Download the file (Green button on the upper right "clone or download v" > "Down
 ===Taxiing===
 #Set the flaps to two notches (<code>]</code> two times). 
 #Release parking Brake (<code>B</code> or lever on center console).
-#Lock the tailwheel to the rudder by pressing <code>l</code> (or using the lever on the center console), or use your brakes on <code>,</code> and <code>.</code> (float/point) buttons for steering.
+#Lock the tailwheel by pressing <code>l</code> (or using the lever on the center console), or use your brakes on <code>,</code> and <code>.</code> (float/point) buttons for steering.
 ===Takeoff===
 #Full power to takeoff.
 #Rotate at correct takeoff speed for load.
@@ -56,10 +59,10 @@ Download the file (Green button on the upper right "clone or download v" > "Down
 
 ==Whats next?==
 *3D-cockpit:
-**work on comm/nav panel, some switches/lights
-**sink instruments into panel, panel texture, advices and lightmaps
+**work on comm/nav panel, some switches/lights '''(Done, development branch)''
+**sink instruments into panel, panel texture, advices and lightmaps '''(Done, development branch)''
 **add overhead panel
-**New horns
+**New horns '''(Done, development branch)''
 **Cockpit textures
 **more
 *animate Cowl flaps (3d-Work) and (Rudder/Elevator) Tab
@@ -87,6 +90,12 @@ Large Updates in 2018
 *Help file
 *Fuel system
 *Panel model, texture, lightmap
+
+Large Updates in 2019  '''(development branch only)''
+*Finished Panel (all instruments and buttons, tooltips,...)
+**Alternate source, ai cage, electrical system
+**New (real c46) startup sounds
+
 
 [[/images/TBlspv.png]]
 
